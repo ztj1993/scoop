@@ -1,16 +1,16 @@
 {
-    "version": "12.26.0",
+    "version": "12.28.0",
     "description": "A fast and disk space efficient Node package manager.",
     "homepage": "https://pnpm.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip",
-            "hash": "a69c7aad32dd39eef8f1dbb0cc06d81d12e58cd77ba9aae8f2f45ebd8895bd7d"
+            "url": "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip",
+            "hash": "5082ff8539cf12b5a47e860c70e474659c9947c0ef73a57dcc8f4dd1ea85c61a"
         },
         "arm64": {
-            "url": "https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-arm64.zip",
-            "hash": "80e1d0efaa1bdbd4b0ec57310d7c94532fb3e27582b239df6fc52fc811cc0fd8"
+            "url": "https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-arm64.zip",
+            "hash": "635ff5fd5c73fc8a37b351a2f125045821d648556dfbe6c3823148254e2c905f"
         }
     },
     "bin": [
