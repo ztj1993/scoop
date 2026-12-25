@@ -1,5 +1,5 @@
 {
-    "version": "20261217.1",
+    "version": "20261224.1",
     "description": "High-performance PAC (Proxy Auto-Config) file based on Radix Tree CNIP matching, with automated Windows PAC proxy configuration.",
     "homepage": "https://github.com/zhiyi7/gfw-pac",
     "license": {
@@ -15,9 +15,9 @@
     "suggest": {
         "python": "python"
     },
-    "url": "https://github.com/zhiyi7/gfw-pac/archive/refs/tags/v20261217.1.zip",
-    "hash": "e12564989fb9417c9d3ca1b270fb3de7a365dbe9e361b1e37ff36f3d9d4cf50d",
-    "extract_dir": "gfw-pac-20261217.1",
+    "url": "https://github.com/zhiyi7/gfw-pac/archive/refs/tags/v20261224.1.zip",
+    "hash": "8324d7836fef6c6d3677f5bc53841607af043a535dca714dacf844fc3a41ff23",
+    "extract_dir": "gfw-pac-20261224.1",
     "post_install": [
         "$bucket_dir = Find-BucketDirectory -Root -Name $bucket",
         "if (Test-Path \"$bucket_dir\\scripts\\gfw-pac\") {",
