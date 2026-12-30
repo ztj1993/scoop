@@ -1,5 +1,5 @@
 {
-    "version": "2.6.24",
+    "version": "2.6.25",
     "description": "Transparent proxy injector for Antigravity, forcing SOCKS5/HTTP proxy without TUN mode on Windows.",
     "homepage": "https://github.com/yuaotian/antigravity-proxy",
     "license": {
@@ -22,22 +22,22 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.24/antigravity-proxy-v2.6.24-ide-win-x64.zip",
-                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.24/antigravity-proxy-v2.6.24-cli-win-x64.zip"
+                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.25/antigravity-proxy-v2.6.25-ide-win-x64.zip",
+                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.25/antigravity-proxy-v2.6.25-cli-win-x64.zip"
             ],
             "hash": [
-                "0f3e1c74c2fbdc614d0542275b0bb2085ba95fa4062c1589576165146078abf6",
-                "5418d4505dcccbc6e0df9cc4126c5c1612f2aefdcfbf48ac6b31e56618328568"
+                "221aee80f2cab550cfd665f3188260d62f9a750ffd671c424a3cad5dcc43d278",
+                "5cfe5b3183874dbb049c9bd8cc19f95ed07689c53b3bd9e3cd83dc1e7a437687"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.24/antigravity-proxy-v2.6.24-ide-win-x86.zip",
-                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.24/antigravity-proxy-v2.6.24-cli-win-x86.zip"
+                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.25/antigravity-proxy-v2.6.25-ide-win-x86.zip",
+                "https://github.com/yuaotian/antigravity-proxy/releases/download/v2.6.25/antigravity-proxy-v2.6.25-cli-win-x86.zip"
             ],
             "hash": [
-                "23de7b956079deaf1798e632f1fd54893ecb12eb48d173f5c9fad798db14f43e",
-                "c10017deeb375bd3a2d122f21dc18b0d00c69a16e0a47438d9d272f15dbc780c"
+                "5b39d24c1af069beea19360bd8f41a0f36c91a97bad9563d35f89c726a5f0ca3",
+                "4e0d86ce7da643044305c446fdff9a92c15212778c5d928f9457bdd300de75c7"
             ]
         }
     },
