@@ -1,12 +1,12 @@
 {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "description": "A modern remote terminal workspace built with Tauri, React, and Rust",
     "homepage": "https://nyaterm.app/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nyakang/nyaterm/releases/download/v2.2.0/NyaTerm_2.2.0_windows_x64_portable.zip",
-            "hash": "67bc5fd04fef6741e9bb8229bbcd729bc918e8187b2313abbfd5122130566bb2"
+            "url": "https://github.com/nyakang/nyaterm/releases/download/v2.2.1/NyaTerm_2.2.1_windows_x64_portable.zip",
+            "hash": "8aef2d694f5fbc020da8a98dd40c43f41ffa9076cea5694f42d13847eae2c735"
         }
     },
     "extract_dir": "NyaTerm-portable",
